@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>For Gloria 🌸</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1a0a12">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="apple-touch-icon" href="images/app-icon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background layers -->
+    <div class="bg-image" id="bg-image"></div>
+    <div class="bg-image bg-image--prev" id="bg-image-prev"></div>
+    <div class="grain"></div>
+    <div class="vignette"></div>
+
+    <!-- Floating particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Main content -->
+    <div class="content">
+        <div class="top-bar">
+            <span class="greeting" id="greeting">Good morning</span>
+            <span class="time" id="clock"></span>
+        </div>
+
+        <div class="quote-wrapper">
+            <div class="quote-bubble" id="quote-bubble">
+                <span class="sparkle sparkle--1">&#10022;</span>
+                <span class="sparkle sparkle--2">&#10038;</span>
+                <div class="quote-mark">&ldquo;</div>
+                <h1 class="quote-text" id="quote-text">Loading...</h1>
+                <div class="burst-container" id="burst-container"></div>
+            </div>
+            <div class="next-note" id="next-note">A new note arrives tomorrow at noon</div>
+        </div>
+
+        <div class="bottom-bar">
+            <span class="from">&hearts; Pratham</span>
+            <button class="notify-btn" id="notify-btn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                    <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                </svg>
+                Enable Notifications
+            </button>
+        </div>
+    </div>
+
+    <!-- Quote change indicator -->
+    <div class="pulse-ring" id="pulse-ring"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
